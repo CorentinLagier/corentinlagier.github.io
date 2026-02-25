@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>LAGIER Corentin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio de LAGIER Corentin - Designer / infographiste / Créatif." />
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="script.js">
+</head>
+<body>
+  <!-- ---------- HEADER / NAV ---------- -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav">
+
+        <div class="logo">
+      <img src="logo/Logo_LC_white&blue.png" alt="LOGO_LC" class="logo-img" >
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+          <span>Menu</span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#hero">Accueil</a>
+          <a href="#about">À propos</a>
+          <a href="#projects">Projets</a>
+          <a href="#skills">Compétences</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-cta">
+          <a href="#contact" class="btn btn-ghost">Me contacter</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ---------- HERO ---------- -->
+    <section id="hero" class="section">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">Portfolio</div>
+            <h1 class="hero-title">Salut, moi c’est <span style="color: var(--accent);">Corentin LAGIER</span>.</h1>
+            <p class="hero-subtitle">
+              Designer / infographiste polyvalent. Je conçois des expériences visuelles claires avec une sensibilitée sportive, 
+              allant de l'identité visuelle à la maquette web.
+            </p>
+
+            <div class="hero-tags">
+              <span class="tag-pill">Infographie</span>
+              <span class="tag-pill">Identité visuelle</span>
+              <span class="tag-pill">Graphisme sport</span>
+              <span class="tag-pill">Logo design</span>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+              <a href="#contact" class="btn btn-ghost">Discutons de ton projet</a>
+              <span class="hero-note">Disponible pour des missions freelance</span>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <div class="hero-card-inner">
+              <div style="display:flex; gap:1rem; align-items:center;">
+                <div class="hero-logo">
+      <img src="logo/Logo_LC_white&blue.png" alt="LOGO_LC" class="logo-img" >
+        </div>
+                <div class="hero-name-role">
+                  <h2>LAGIER Corentin</h2>
+                  <span>Designer / infographiste</span>
+                </div>
+              </div>
+
+              <div class="hero-meta">
+                <span class="hero-meta-pill">Basé en France</span>
+                <span class="hero-meta-pill">+1 an d'expérience</span>
+              </div>
+
+              <div class="hero-soft">
+                <strong>Ce que j’apporte :</strong><br />
+                des interfaces claires, une attention aux détails typographiques, et des expériences cohérentes
+                entre web et mobile.
+              </div>
+
+              <div class="hero-status">
+                <span><span class="status-dot"></span>Ouvert à de nouvelles opportunités</span>
+                <span>Remote & présentiel</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- À PROPOS ---------- -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">À propos</h2>
+          <p class="section-subtitle">
+            Quelques infos pour mieux comprendre qui je suis, d’où je viens et comment je travaille.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Je conçois des interfaces et des identités visuelles pour des marques, produits et services digitaux.
+              J’aime transformer des idées en expériences simples, efficaces et esthétiques.
+            </p>
+            <p>
+              J’ai travaillé sur des projets variés : élaboration de catalogue; maquette site web; campagnes marketing; design de flyers, affiche,
+              logo...; design d'equipements sportifs. Je m’adapte facilement aux équipes et aux process existants.
+            </p>
+            <p>
+              En plus du design, j'ai des notions d'intégration front-end, ce qui me permet de collaborer efficacement avec
+              les développeurs et de garantir la fidélité entre maquettes et produit final.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <div class="highlight-label">Expérience</div>
+              <div class="highlight-value">1 an d'expérience en tant qu'infographiste</div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-label">Secteurs</div>
+              <div class="highlight-value">Sport, web, communication...</div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-label">Outils</div>
+              <div class="highlight-value">Figma, Adobe CC, VS Code, </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-label">Langues</div>
+              <div class="highlight-value">Français, anglais, japonais</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- PROJETS ---------- -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Projets sélectionnés</h2>
+          <p class="section-subtitle">
+            Une sélection de travaux qui reflètent ma façon de penser le design : utile, lisible et agréable à utiliser.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Projet 1 -->
+          <article class="project-card reveal" style="--reveal-delay:0s;">
+            <div class="project-thumb">
+              <img src="images/Monequipe1.png" alt=""> <img src="images/Monequipe2.png" alt=""> <img src="images/Monequipe3.png" alt="">
+            </div>
+            <h3 class="project-title">Maquette web UI/UX, Plateforme de personnalisation textile</h3>
+            <p class="project-desc">
+              🔹 Conception de l’arborescence & parcours utilisateur
+             <br>🔹 Création graphique des pages (header, grid produits, espace de personnalisation)
+              <br>🔹 Travail sur l’identité colorielle & les appels à l’action
+              <br>🔹 Mise en page moderne et aérée pour une expérience visuelle claire
+               
+            </p>
+            <div class="project-meta">
+              <div class="project-tags">
+                <span class="project-tag">UI design</span>
+                <span class="project-tag">Maquettes web</span>
+              </div>
+              <div class="project-links">
+                <a href="#https://eldera.net/mon-equipe/" target="_blank">Voir le site</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="project-card">
+            <div class="project-thumb-arborea">
+              <img src="images/Arborea.png" alt="Logo Arborea" class="arborea">
+            </div>
+            <h3 class="project-title">Arboréa, Projet personnel / Identité visuelle</h3>
+            <p class="project-desc">
+              Recherche graphique autour de l’organique & du végétal
+              <br>🔹 Création d’un monogramme figuratif en ligne continue
+              <br>🔹 Définition d’une palette douce et naturelle (vert forêt / beige)
+              <br>🔹 Travail d’équilibre entre forme, typographie et symbole
+            </p>
+            <div class="project-meta">
+              <div class="project-tags">
+                <span class="project-tag">Identité visuelle</span>
+                <span class="project-tag">Direction artistique</span>
+              </div>
+             <!-- <div class="project-links">
+                <a href="#" target="_blank" rel="noreferrer">Voir le cas détaillé</a>
+              </div>
+            </div>-->
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="project-card">
+            <div class="project-thumb-3">
+              <img src="images/subli-veore.jpg" alt="">
+            </div>
+            <h3 class="project-title">Design textile / Maillot de rugby</h3>
+            <p class="project-desc">
+              🔹 Création du motif principal et des découpes graphiques
+             <br> 🔹 Choix des couleurs, contrastes & placements
+            <br>  🔹 Respect des contraintes ergonomiques d’un vêtement sportif
+              <br>🔹 Design dynamique, visible sur le terrain et cohérent en mouvement
+            </p>
+            <div class="project-meta">
+              <div class="project-tags">
+                <span class="project-tag">Design textile</span>
+                <span class="project-tag">Illustrator</span>
+              </div>
+              <!--<div class="project-links">
+                <a href="#" target="_blank" rel="noreferrer">Code source</a>
+              </div> -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- COMPÉTENCES ---------- -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Compétences</h2>
+          <p class="section-subtitle">
+            Les outils et savoir-faire que j’utilise au quotidien pour donner vie aux projets.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Design & produit</h3>
+            <div class="skill-list">
+              <span>Identité visuelle & logotype</span>
+              <span>Identité visuelle</span>
+              <span>Moodboards</span>
+              <span>Prototypage</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Outils</h3>
+            <div class="skill-list">
+              <span>Figma</span>
+              <span>Adobe AE / PS / AI / ID</span>
+              <span>Notion</span>                                                        
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Front-end</h3>
+            <div class="skill-list">
+              <span>HTML / CSS</span>
+              <span>JavaScript</span>
+              <span>Responsive design</span>
+              <span>Accessibilité</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- CONTACT ---------- -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Un projet en tête, une question, une idée ? Je serai ravi d’en discuter.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-text">
+            <p>
+              Tu peux me contacter directement par mail. N’hésite pas à partager quelques détails sur
+              ton projet (contexte, budget, délais), je te répondrai dès que possible.
+            </p>
+          </div>
+          <div class="contact-items">
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">
+                <a href="mailto:corentin.lagier@outlook.fr">corentin.lagier@outlook.fr</a>
+              </div>
+            </div>
+            <div>
+             <!-- <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-value">
+                <a href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noreferrer">
+                  linkedin.com/in/ton-profil
+                </a>
+              </div> -->
+            </div>
+            <div>
+              <div class="contact-item-label">Autre</div>
+              <div class="contact-item-value">
+                Portfolio PDF / Behance / Dribbble / GitHub, selon ce que tu as.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ---------- FOOTER ---------- -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span>© <span id="year"></span> LAGIER Corentin. Tous droits réservés.</span>
+        <span>Design & intégration faits main.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
